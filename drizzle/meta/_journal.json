@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1764464299974,
+      "tag": "0000_tense_shooting_star",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1764464548205,
+      "tag": "0001_far_tyrannus",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1764464634761,
+      "tag": "0002_ambitious_morlocks",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1764464842495,
+      "tag": "0003_unknown_toxin",
+      "breakpoints": true
+    }
+  ]
+}

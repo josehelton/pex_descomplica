@@ -1,0 +1,2 @@
+ALTER TABLE `usuarios` MODIFY COLUMN `criado_em` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP;--> statement-breakpoint
+ALTER TABLE `usuarios` MODIFY COLUMN `atualizado_em` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP;
